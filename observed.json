@@ -1,0 +1,17 @@
+{
+ "fetched_at": "2026-12-14T08:17:50.197Z",
+ "images": {
+  "filmcraft": {
+   "url": "https://github.com/linuxserverlabs-playground/docker-filmcraft",
+   "stars": 0,
+   "archived": false,
+   "pushed_at": "2026-11-02T18:55:32Z"
+  },
+  "photocraft": {
+   "url": "https://github.com/linuxserverlabs-playground/docker-photocraft",
+   "stars": 0,
+   "archived": false,
+   "pushed_at": "2026-11-22T20:06:42Z"
+  }
+ }
+}
